@@ -1,0 +1,14 @@
+# ============================================================
+# requirements.txt — MuleDetect: AI/ML Mule Account Classifier
+# Compatible with Python 3.10+ (tested on Python 3.13)
+# Uses >= constraints so pip selects pre-built wheels automatically.
+# ============================================================
+
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+xgboost>=2.1.0
+streamlit>=1.36.0
+joblib>=1.4.0
+matplotlib>=3.9.0
+shap>=0.45.0
